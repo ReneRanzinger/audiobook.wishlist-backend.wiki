@@ -25,7 +25,7 @@ The possible log levels are:
 * OFF
 
 ## Configure logging
-Logging can be configured using the application.properties file. The following example will set the log level for the application to INFO:
+Logging can be configured using the [application.properties](../../blob/main/src/main/resources/application.properties) file. The following example will set the log level for the application to INFO:
 ```
 logging.level.root=INFO
 ```
