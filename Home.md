@@ -6,3 +6,4 @@ Best to use an IDE that support Spring. [Eclipse](https://www.eclipse.org/) has 
 * [Creating a Spring Boot project](Creating-a-Spring-Boot-project)
 * [Logging](Logging)
 * [Server configuration](Server-configuration)
+* [In memory database H2](In-memory-database-H2)
