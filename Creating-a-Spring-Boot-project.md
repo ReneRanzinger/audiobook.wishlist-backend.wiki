@@ -10,8 +10,8 @@ Select the settings for the intended project:
 
 ![Spring initializr](https://github.com/ReneRanzinger/audiobook.wishlist-backend/assets/2267640/111e188e-4f01-4084-a851-ba98bec28c7d)
 
-As dependencies select:
+As **Dependencies** select:
 * Spring Boot DevTools (will allow to LiveReload the application while developing)
 * Spring Web (will create a web application using a Apache Tomcat container)
 
-clicking on **Generate** will create the project and download a compressed version to your computer. These files can than be used as a starting point for the project by importing them as Maven project.
+Clicking on **Generate** will create the project and download a compressed version to your computer. These files can than be used as a starting point for the project by importing them as Maven project.
