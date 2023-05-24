@@ -24,3 +24,24 @@ You will need to adjust the JDBC URL. If you did not do any further configuratio
 [mo.s.b.a.h2.H2ConsoleAutoConfiguration : H2 console available at '/h2-console'. Database available at 'jdbc:h2:mem:d4e7cc8b-66e4-4e3a-81e3-9fe4e8009761'
 ```
 
+## Advanced configuration
+In addition to the default configuration to access the database it is also possible to fix the database name, set a user name and password.
+```
+spring.datasource.url=jdbc:h2:mem:myDB
+spring.datasource.username=sa
+spring.datasource.password=
+spring.datasource.driver-class-name=org.h2.Driver
+```
+This example creates a in memory database with the name *myDB* uses the default user *sa* with no password.
+
+## File based H2 database
+It is also possible to use the H2 database as a file based database. For this purpose change the URL in the advanced configuration to:
+```
+spring.datasource.url=jdbc:h2:file:~/test.db
+```
+to create a file *test.db* in the Linux home directory. In this case tables are not created by default so generate DDL needs to be enabled:
+```
+spring.jpa.generate-ddl=true
+spring.jpa.hibernate.ddl-auto=create
+```
+The first line enables generate DDL. The second line defines that table will be only created. If the database should be wiped after the run use `create-drop`.
