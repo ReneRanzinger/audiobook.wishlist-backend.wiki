@@ -10,7 +10,7 @@ To add the database to the project the following dependency needs to be added to
 ```
 
 ## Accessing database
-At the following lines to the application.properties file:
+At the following lines to the [application.properties](../blob/main/src/main/resources/application.properties) file:
 ```
 spring.h2.console.enabled=true
 spring.h2.console.path=/h2-console
@@ -25,7 +25,7 @@ You will need to adjust the JDBC URL. If you did not do any further configuratio
 ```
 
 ## Advanced configuration
-In addition to the default configuration to access the database it is also possible to fix the database name, set a user name and password.
+In addition to the default configuration to access the database it is also possible to fix the database name, set a user name and password in the [application.properties](../blob/main/src/main/resources/application.properties).
 ```
 spring.datasource.url=jdbc:h2:mem:myDB
 spring.datasource.username=sa
@@ -35,7 +35,7 @@ spring.datasource.driver-class-name=org.h2.Driver
 This example creates a in memory database with the name *myDB* uses the default user *sa* with no password.
 
 ## File based H2 database
-It is also possible to use the H2 database as a file based database. For this purpose change the URL in the advanced configuration to:
+It is also possible to use the H2 database as a file based database. For this purpose change the URL in the advanced configuration of the [application.properties](../blob/main/src/main/resources/application.properties):
 ```
 spring.datasource.url=jdbc:h2:file:~/test.db
 ```
